@@ -287,6 +287,28 @@ Screenshots demonstrating the implementation and configuration will be added her
 **Project:** AWS Static Website Hosting Using Amazon S3 and CloudFront  
 **Domain:** https://s3-project.techscriptlab.com/  
 **Status:** Deployed
+## 10. Project Cost
 
-## Cost
-_To be added after checking the AWS bill._
+This project uses AWS services with usage-based pricing.
+
+| AWS Service | Pricing Model |
+|---|---|
+| Amazon S3 | Storage, requests, and data transfer |
+| Amazon CloudFront | Data transfer and HTTP/HTTPS requests |
+| AWS Certificate Manager | Public SSL/TLS certificate used with CloudFront at no additional certificate charge |
+| Cloudflare DNS | DNS management |
+
+**Cost Optimization:**
+
+- Kept AWS WAF disabled to avoid additional costs.
+- Used SSE-S3 encryption instead of AWS KMS.
+- Used a private S3 bucket with CloudFront OAC.
+- Monitored resource usage to avoid unnecessary expenses.
+
+**Note:** Actual costs depend on storage, website traffic, requests, and data transfer. Refer to AWS Cost Explorer for the actual project expenses.
+
+
+
+
+
+
