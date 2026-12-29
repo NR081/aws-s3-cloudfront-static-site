@@ -1,7 +1,5 @@
 # Static Website on AWS (S3 + CloudFront)
 
-**Status:** In progress
-
 ## What it is
 A small static website stored in a private Amazon S3 bucket and delivered over HTTPS by Amazon CloudFront.
 
@@ -19,8 +17,7 @@ Later: custom domain with Route 53 and AWS Certificate Manager.
 - Private bucket: visitors cannot open the files directly from S3.
 - CloudFront: adds HTTPS and serves files from locations near the visitor.
 
-## Steps I followed
-# AWS Static Website Hosting Using Amazon S3 and CloudFront
+## AWS Static Website Hosting Using Amazon S3 and CloudFront: Steps
 
 ## 1. Project Overview
 
