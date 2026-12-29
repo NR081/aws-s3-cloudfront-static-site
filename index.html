@@ -3,16 +3,105 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Naren Suryananda | AWS Static Website Project</title>
+  <title>Naren Kumar | AWS Solutions Architect Associate</title>
+  <meta name="description" content="Portfolio of Naren Kumar, AWS Certified Solutions Architect - Associate from Ahmedabad, Gujarat.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <h1>Naren Suryananda</h1>
-    <p>Technical content writer and AWS Certified Solutions Architect - Associate.</p>
-    <h2>About this project</h2>
-    <p>This is a practice project: a static website stored in Amazon S3 and delivered by Amazon CloudFront.</p>
-    <a class="button" href="https://techscriptlab.com">Visit Tech Script Lab</a>
-  </main>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#top">Naren Kumar</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="tag">AWS Certified</p>
+      <h1>AWS Solutions Architect - Associate</h1>
+      <p>I am Naren Kumar from Ahmedabad, Gujarat. I build secure and simple solutions on AWS and explain them in clear words.</p>
+      <a class="button" href="#projects">See my projects</a>
+      <a class="button outline" href="mailto:nrkumar081@gmail.com">Email me</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About me</h2>
+      <p>I have passed the AWS Certified Solutions Architect - Associate exam. I also bring 3 years of experience as a technical content writer, so I can document my work and explain it to technical and non-technical people.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="soft">
+    <div class="wrap">
+      <h2>AWS knowledge areas</h2>
+      <p>Areas covered by the Solutions Architect - Associate certification.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Secure design</h3>
+          <p>IAM, KMS, Secrets Manager, Security Groups, Network ACLs, WAF, Shield</p>
+        </article>
+        <article class="card">
+          <h3>Resilient design</h3>
+          <p>Multi-AZ, Auto Scaling, Elastic Load Balancing, Route 53, SQS, SNS, AWS Backup</p>
+        </article>
+        <article class="card">
+          <h3>High performance</h3>
+          <p>EC2, Lambda, ECS, EKS, S3, EBS, EFS, RDS, Aurora, DynamoDB, ElastiCache, CloudFront</p>
+        </article>
+        <article class="card">
+          <h3>Cost optimisation</h3>
+          <p>S3 storage classes, lifecycle rules, Savings Plans, Spot Instances, AWS Budgets, Cost Explorer</p>
+        </article>
+        <article class="card">
+          <h3>Networking</h3>
+          <p>VPC, subnets, route tables, Internet and NAT gateways, VPC endpoints, VPN, Direct Connect</p>
+        </article>
+        <article class="card">
+          <h3>Monitoring and automation</h3>
+          <p>CloudWatch, CloudTrail, AWS Config, CloudFormation, Systems Manager</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Static website on S3 and CloudFront</h3>
+          <p>This page. Files are kept in a private S3 bucket and delivered over HTTPS by CloudFront on my own subdomain.</p>
+          <p><strong>Used:</strong> S3, CloudFront, Certificate Manager, DNS, AWS Budgets, Git</p>
+          <p><strong>Solved:</strong> a certificate that did not cover my subdomain, and an AccessDenied error page.</p>
+          <a href="https://github.com/NR081/aws-s3-cloudfront-static-site">View code on GitHub</a>
+        </article>
+        <article class="card">
+          <h3>Tech Script Lab website</h3>
+          <p>My WordPress website with service pages, blogs and tutorials, hosted on AWS.</p>
+          <p><strong>Used:</strong> Amazon Lightsail, WordPress</p>
+          <a href="https://techscriptlab.com">Visit the website</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="soft">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>Ahmedabad, Gujarat</p>
+      <p><a href="mailto:nrkumar081@gmail.com">nrkumar081@gmail.com</a></p>
+      <p><a href="https://github.com/NR081">github.com/NR081</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">&copy; 2026 Naren Kumar</div>
+  </footer>
 </body>
 </html>
